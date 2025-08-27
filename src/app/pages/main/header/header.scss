@@ -1,0 +1,78 @@
+mat-toolbar {
+  background: transparent;
+  box-shadow: none;
+  min-height: 180px;
+  padding: 50px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center; // ทุกอย่างอยู่ตรงกลางแนวนอน
+}
+
+mat-toolbar img {
+  height: 116px !important; // บังคับให้ใหญ่ขึ้น
+  padding: 10px;
+}
+
+.header-center {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; // ข้อความและ subtitle ชิดซ้าย
+  justify-content: center;
+  flex: 1;
+  text-align: left;
+  margin-top: 50px;
+  padding-left: 0;
+  align-self: flex-start; // บังคับให้ชิดซ้ายสุด
+}
+
+.header-center h1 {
+  margin: 0;
+  font-size: 40px;
+  width: 100%;
+}
+
+.subtitle {
+  font-size: 28px;
+  width: 100%;
+  text-align: left; // subtitle ชิดซ้ายใต้ h1
+  margin-top: 30px;
+}
+
+.header-title-row {
+  display: flex;
+  align-items: center;
+  gap: 24px; // ระยะห่างระหว่าง h1 กับ p
+}
+
+.header-title-row h1,
+.header-title-row p {
+  margin: 0;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; // ทั้งก้อนชิดซ้าย
+  width: 100%;
+}
+
+.logo {
+  height: 116px !important;
+  padding: 10px;
+  margin-right: 16px; // เพิ่มระยะห่างระหว่างรูปกับข้อความ
+}
+
+.logout-btn {
+  font-size: 18px;
+  font-family: 'Sriracha', cursive;
+  padding: 8px 24px;
+  background: #e67e22 !important;
+  color: #fff !important;  
+  border-radius: 6px;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+

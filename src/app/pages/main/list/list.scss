@@ -1,0 +1,116 @@
+.Picture {
+    display: flex;
+    flex-direction: column;
+    /* จัดเรียงแนวตั้ง */
+    align-items: center;
+    /* จัดกึ่งกลางแนวนอน */
+    gap: 10px;
+    /* ระยะห่างระหว่างรูปกับปุ่ม */
+}
+
+.header {
+    text-align: center;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; // ให้อยู่กึ่งกลางแนวนอนด้วย
+    margin-top: 20px;
+    flex-direction: row;
+}
+
+.list-container {
+    text-align: center;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; // ให้อยู่กึ่งกลางแนวนอนด้วย
+    margin-top: 20px;
+    flex-direction: row;
+}
+
+.btn {
+    font-family: 'Sriracha', cursive;
+    background-color: rgba(255, 255, 255, 0);
+    color: green !important;
+    border-radius: 6px;
+    box-shadow: none;
+    display: flex;
+    align-items: center;
+    border: none;
+}
+
+h1 {
+    font-size: 35px;
+    font-weight: normal;
+}
+
+.list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+    align-items: center; // จัดให้อยู่กลาง container
+}
+
+.item-card {
+  display: flex;
+  gap: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0);
+  width: 620px;
+  max-width: 100%;
+  align-items: flex-start;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  text-align: left;
+  justify-content: flex-start;
+  margin-top: 90px;
+}
+
+.AddToCartBtn {
+  font-family: 'Sriracha', cursive;
+  background-color: #e67e22;
+  color: white !important;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+
+  align-self: flex-end;   /* ชิดขวา */
+  margin-top: 20px;       /* ดันลงด้านล่าง */
+}
+
+.item-image {
+    width: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.item-name {
+    font-size: 28px;
+    margin: 0;
+    font-weight: normal;
+}
+
+.item-description {
+    font-size: 20px;
+    color: green;
+    margin: 0;
+}
+
+.icon-center {
+  display: flex;
+  justify-content: center; /* จัดกึ่งกลางแนวนอน */
+  align-items: center;     /* จัดกึ่งกลางแนวตั้ง */
+  height: 100%;            /* ต้องมีความสูงถึงจะจัดกึ่งกลางแนวตั้งได้ */
+}

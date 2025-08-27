@@ -1,0 +1,22 @@
+<app-header></app-header>
+
+<div class="Picture">
+  <img src="assets/Images/products-coffee.png" alt="Logo">
+</div>
+
+<div class="bt">
+  <button class="menu-btn" [routerLink]="['/list', 'hot']">
+    <img src="assets/Images/icon_hot.png" alt="Logo" class="img">
+    <p>เมนูร้อน</p>
+  </button>
+
+  <button class="menu-btn" [routerLink]="['/list', 'cool']">
+    <img src="assets/Images/icon_cool.png" alt="Logo" class="img">
+    <p>เมนูเย็น</p>
+  </button>
+
+  <button class="menu-btn" [routerLink]="['/list', 'smooty']">
+    <img src="assets/Images/icon_smooty.png" alt="Logo" class="img">
+    <p>เมนูปั่น</p>
+  </button>
+</div>

@@ -1,0 +1,16 @@
+<mat-toolbar>
+  <div class="header-row">
+    <img src="assets/Images/logo.png" alt="Logo" class="logo">
+    <div class="header-center">
+      <h1>Café Amazon &#64; CS-MSU</h1>
+      <p class="subtitle">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        {{ user?.fullname }} ({{ user?.role }})
+      </p>
+    </div>
+    <div style="padding: 30px;">
+      <button mat-raised-button color="primary" class="logout-btn" (click)="logout()">
+        <mat-icon>logout</mat-icon> ออกจากระบบ
+      </button>
+    </div>
+  </div>
+</mat-toolbar>

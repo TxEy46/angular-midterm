@@ -1,0 +1,79 @@
+.example-card {
+  width: 350px;
+  height: 550px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+  /* ใช้ flex เพื่อดันปุ่มลงล่าง */
+  display: flex;
+  flex-direction: column;
+}
+
+.example-card p {
+  font-size: 30px;
+  color: #000;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.logo {
+  width: 45%;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* ให้กินพื้นที่ที่เหลือ */
+  padding: 0 20px;
+}
+
+mat-form-field {
+  width: 80%;           // กำหนดความกว้างตามต้องการ
+  margin: 0 auto 12px;  // กึ่งกลางแนวนอน + ช่องว่างด้านล่าง
+  display: block;       // ให้เป็น block element เพื่อให้ margin:auto ทำงาน
+}
+
+/* ดันปุ่มไปอยู่ล่าง */
+.button-wrapper {
+  margin-top: auto;
+}
+
+button {
+  width: 80%;
+  margin: 0 auto 12px;  // กึ่งกลางแนวนอน + ช่องว่างด้านล่าง
+  display: block;
+}
+
+.login-btn {
+  font-size: 18px;
+  font-family: 'Sriracha', cursive;
+  padding: 8px 24px;
+  background: #e67e22 !important;
+  color: #fff !important;
+  border-radius: 6px;
+  box-shadow: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer {
+  text-align: center;   // จัดข้อความให้อยู่กึ่งกลาง
+  margin-top: 20px;     // เว้นระยะด้านบนถ้าต้องการ
+  font-size: 14px;
+  color: #555;          // ปรับสีตามชอบ
+  font-weight: bold;
+}
+

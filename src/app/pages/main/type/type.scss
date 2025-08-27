@@ -1,0 +1,47 @@
+.Picture {
+    display: flex;
+    flex-direction: column; /* จัดเรียงแนวตั้ง */
+    align-items: center;    /* จัดกึ่งกลางแนวนอน */
+    gap: 10px;              /* ระยะห่างระหว่างรูปกับปุ่ม */
+}
+
+.menu-btn {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(0, 0, 0, 0); /* พื้นหลังโปร่งใสเล็กน้อย */
+    border: none;
+    cursor: pointer;
+    padding: 5px 20px;
+    border-radius: 5px; /* ทำมุมมนเล็กน้อย ดูสวยขึ้น */
+    transition: background-color 0.3s ease; /* ทำให้การเปลี่ยนสีเรียบเนียน */
+    font-family: 'Sriracha', cursive;
+}
+
+.menu-btn:hover {
+    background-color: rgba(0, 0, 0, 0.1); /* พื้นหลังชัดขึ้นเมื่อชี้ */
+}
+
+.menu-btn .logo {
+    width: 24px;
+    height: 24px;
+}
+
+.menu-btn p {
+    margin: 0;
+    font-size: 16px;
+    color: #000;
+}
+
+.menu-btn .img {
+    width: auto;
+    height: auto;
+}
+
+.bt {
+    display: flex;
+    flex-direction: row; /* จัดเรียงแนวนอน */
+    align-items: center;
+    justify-content: center;
+}

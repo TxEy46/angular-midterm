@@ -1,1 +1,38 @@
+// Include theming for Angular Material with `mat.theme()`.
+// This Sass mixin will define CSS variables that are used for styling Angular Material
+// components according to the Material 3 design spec.
+// Learn more about theming and how to use it for your application's
+// custom components at https://material.angular.dev/guide/theming
+@use '@angular/material' as mat;
+
+html {
+  @include mat.theme((
+      color: (
+        primary: mat.$azure-palette,
+        tertiary: mat.$blue-palette,
+      ),
+      typography: 'Sriracha, cursive',
+      density: 0,
+    ));
+}
+
+body {
+  margin: 0;
+  font-family: 'Sriracha', cursive;
+
+  /* รูปบนสุดก่อน แล้วค่อยพื้นหลัง */
+  background-image: url('./assets/Images/e4a8790137dd4dadac10e704e3d92700.png'),
+                    url('./assets/Images/bg.jpeg');
+  background-position: top center, top center; /* ตัวที่สองเริ่มจากบน */
+  background-repeat: no-repeat, repeat-y;      /* ตัวที่สองซ้ำตามแนว Y */
+  background-size: 100% 340px, 100% auto;     /* ตัวแรก fix สูง 340px, ตัวสองกว้าง 100% สูงอัตโนมัติ */
+  width: 100%;
+  min-height: 100%;
+}
+
 /* You can add global styles to this file, and also import other style files */
+
+html,
+body {
+  height: 100%;
+}

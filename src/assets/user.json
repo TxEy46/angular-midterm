@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "email": "manager@gmail.com",
+      "password": "123",
+      "fullname": "สมชาย ใจดี",
+      "role": "ผู้จัดการ"
+    },
+    {
+      "email": "member@gmail.com",
+      "password": "123",
+      "fullname": "อาจารย์ สมศรี",
+      "role": "สมาชิก"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<app-header></app-header>
+
+<div class="header">
+  <button class="btn" (click)="Back()">
+    <h1>หน้าหลัก</h1>
+  </button>
+  <h1>/เมนู{{ getTypeName() }}</h1>
+</div>
+
+<div class="list-container">
+  <div *ngFor="let coffee of coffees" class="item-card">
+    <img [src]="'assets/Images/' + coffee.Image" alt="{{ coffee.ProductName }}" class="item-image">
+    <div class="item-info">
+      <h2 class="item-name">{{ coffee.ProductName }}</h2>
+      <p class="item-description">{{ coffee.Description }}</p>
+      <button class="AddToCartBtn" (click)="AddToCart(coffee)">
+        <div class="icon-center">
+          <mat-icon>shopping_cart</mat-icon>
+        </div>
+      </button>
+    </div>
+  </div>
+</div>

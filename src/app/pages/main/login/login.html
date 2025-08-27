@@ -1,0 +1,25 @@
+<div class="content">
+    <mat-card class="example-card" appearance="outlined">
+        <img src="assets/Images/logo.png" alt="Logo" class="logo">
+        <p>ระบบพนักงาน</p>
+        <form (ngSubmit)="login()" #loginForm="ngForm" class="login-form">
+            <mat-form-field appearance="outline" class="w-full" hideRequiredMarker>
+                <mat-label>อีเมล</mat-label>
+                <input matInput type="email" placeholder="กรอกอีเมล" name="email" [(ngModel)]="email" required>
+            </mat-form-field>
+
+            <mat-form-field appearance="outline" class="w-full" hideRequiredMarker>
+                <mat-label>รหัสผ่าน</mat-label>
+                <input matInput type="password" placeholder="กรอกรหัสผ่าน" name="password" [(ngModel)]="password"
+                    required>
+            </mat-form-field>
+
+            <button mat-raised-button color="primary" class="login-btn">
+                <mat-icon>logout</mat-icon> เข้าสู่ระบบ
+            </button>
+        </form>
+        <div class="footer">
+            <span>Copyright © 2024 Mr.T CS-MSU.</span>
+        </div>
+    </mat-card>
+</div>
